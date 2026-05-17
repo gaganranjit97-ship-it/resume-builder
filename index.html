@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>ResumeCraft - Free Online Resume Builder</title>
+
+  <meta name="description" content="Create professional resumes in minutes. Free Resume Builder with templates, PDF download, and photo support.">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<head>
+  <meta name="google-site-verification" content="odkuxzjUUcV46ZvLazmH_4WVNJys2r2i_mhj46RsUBs"
+  <title>Resume Builders</title> />
+</head>
+
+<body>
+
+  <h1>Resume Builder</h1>
+
+    <div class="left-side">
+
+  <img src="${photoURL}" class="profile-pic"> 
+
+
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="file" id="photo" accept="image/*">
+    <input type="text" id="email" placeholder="Email">
+    <input type="text" id="phone" placeholder="Phone Number">
+
+    <textarea id="skills" placeholder="Your Skills"></textarea>
+    <h3>Experience</h3>
+
+<input id="company" placeholder="Company Name">
+
+<input id="jobTitle" placeholder="Job Title">
+
+<input id="jobStart" placeholder="Start Year (e.g. 2022)">
+
+<input id="jobEnd" placeholder="End Year (e.g. 2024)">
+
+<textarea id="duties" placeholder="Job Duties (one per line)"></textarea>
+
+<button type="button" onclick="addExperience()">Add Another Experience</button>
+
+<div id="extraExperience"></div>
+    <h3>Education</h3>
+
+<input id="college" placeholder="College / University Name">
+
+<input id="degree" placeholder="Degree Name">
+
+<input id="eduStart" placeholder="Start Year (e.g. 2021)">
+
+<input id="eduEnd" placeholder="End Year (e.g. 2025)">
+
+<textarea id="projects" placeholder="Projects / Certificates (one per line)"></textarea>
+
+</ul>
+<select id="template">
+  <option value="modern">Modern</option>
+  <option value="classic">Classic</option>
+  <option value="creative">Creative</option>
+</select>
+    <button onclick="generateResume()">Generate Resume</button>
+
+    <div id="output"></div>
+  <div id="output"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

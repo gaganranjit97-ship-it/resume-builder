@@ -1,0 +1,176 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  margin: 0;
+  padding: 0;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  margin-top: 30px;
+  color: #333;
+}
+
+/* FORM BOX */
+.center {
+  width: 60%;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+/* INPUTS */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* =========================
+   🎯 TEMPLATE CENTER FIX
+   ========================= */
+
+/* OUTER WRAPPER (THIS CENTERS EVERYTHING) */
+#output {
+  width: 50%;
+  display: flex;
+  justify-content: center;   /* 👈 THIS IS THE CENTER FIX */
+  align-items: center;
+  margin-top: 20px;
+}
+
+/* RESUME TEMPLATE BOX */
+#resumeContent {
+  width: 80%;
+  max-width: 900px;
+  display: flex;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  color: #222;
+}
+
+/* LEFT SIDE */
+.left-side {
+  width: 35%;
+  background: #f4f7ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* RIGHT SIDE */
+.right-side {
+  width: 65%;
+  padding: 10px;
+}
+
+/* NAME */
+.name {
+  font-size: 38px;
+  font-weight: 900;
+  color: #007bff;
+}
+
+/* HEADINGS */
+#resumeContent h3 {
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 5px;
+  margin-top: 20px;
+}
+
+/* LISTS */
+#resumeContent ul {
+  padding-left: 20px;
+}
+
+#resumeContent li {
+  margin-bottom: 6px;
+}
+
+/* JOB + EDUCATION HEADER */
+.job-header,
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* DATE */
+.date {
+  font-weight: bold;
+  color: #666;
+  white-space: nowrap;
+}
+
+/* PHOTO */
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #007bff;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .center {
+    width: 90%;
+  }
+
+  #resumeContent {
+    flex-direction: column;
+    width: 95%;
+  }
+
+  .left-side,
+  .right-side {
+    width: 100%;
+  }
+}
+
+/* PRINT (PDF) */
+@media print {
+  body {
+    background: white !important;
+  }
+
+  #resumeContent {
+    box-shadow: none !important;
+  }
+}
+@media (max-width: 768px) {
+  #resumeContent {
+    flex-direction: column !important;
+    width: 95% !important;
+  }
+
+  .left-side,
+  .right-side {
+    width: 100% !important;
+    border-radius: 0 !important;
+  }
+
+  .left-side {
+    background: #f4f7ff;
+  }
+}
